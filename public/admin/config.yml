@@ -77,11 +77,12 @@ collections:
     label: Settings
     files:
       - name: site
-        label: Newsletter
+        label: Newsletter and links
         file: src/content/settings/site.json
         fields:
           - { name: newsletterUrl, label: Substack address, widget: string, required: false, hint: 'e.g. https://humanfirstai.substack.com. While empty, sign-ups are kept in Netlify under Forms > newsletter, ready to import into Substack. When you set this, update the Privacy pages too: they say no newsletter service is used yet.' }
           - { name: newsletterName, label: Newsletter name, widget: string }
+          - { name: linkedinUrl, label: LinkedIn page, widget: string, required: false, hint: 'Linked from the Contact page. Leave empty to hide the link.' }
 
   # Each page exists once per language. The Spanish files reuse the English fields.
   - name: pages

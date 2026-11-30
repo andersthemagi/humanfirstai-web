@@ -1,7 +1,7 @@
 ---
 title: Privacidad
 intro: Qué datos tuyos recoge esta web, qué hacemos con ellos y cómo pedir que los borremos.
-updated: 2026-11-13
+updated: 2026-11-30
 unreviewed: true
 ---
 
@@ -52,7 +52,7 @@ Si crees que hemos tratado mal tus datos, puedes reclamar ante la Agencia Españ
 
 ## Enlaces a otras webs
 
-Algunos de nuestros artículos están publicados en GitHub Pages, y los perfiles de nuestro equipo están en LinkedIn. Esas webs tienen sus propias políticas de privacidad, y lo que recogen depende de ellas.
+Algunos de nuestros artículos están publicados en GitHub Pages, y nuestra página y los perfiles de nuestro equipo están en LinkedIn. Esas webs tienen sus propias políticas de privacidad, y lo que recogen depende de ellas.
 
 ## Quién es responsable
 

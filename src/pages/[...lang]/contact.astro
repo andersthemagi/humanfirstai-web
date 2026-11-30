@@ -1,4 +1,5 @@
 ---
+import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { fill, langOf, langPaths, localPath, useT } from '../../i18n/ui';
 
@@ -6,6 +7,7 @@ export const getStaticPaths = langPaths;
 
 const lang = langOf(Astro.url);
 const t = useT(lang).contact;
+const { linkedinUrl } = (await getEntry('settings', 'site'))!.data;
 // The values are what arrives with the message; only the labels change with the language.
 const reasons = (['help', 'host', 'press', 'other'] as const).map((value) => ({ value, label: t.reasons[value] }));
 ---
@@ -68,6 +70,7 @@ const reasons = (['help', 'host', 'press', 'other'] as const).map((value) => ({ 
         <p class="contact__hint" set:html={fill(t.use, { privacy: localPath(lang, '/privacy/') })} />
       </div>
     </form>
+    {linkedinUrl && <p class="contact__elsewhere" set:html={fill(t.linkedin, { linkedin: linkedinUrl })} />}
   </div>
 </Base>
 
@@ -85,6 +88,9 @@ const reasons = (['help', 'host', 'press', 'other'] as const).map((value) => ({ 
     flex-wrap: wrap;
     align-items: center;
     gap: 12px 24px;
+  }
+  .contact__elsewhere {
+    margin-top: 40px;
   }
   .contact__hint {
     font-size: var(--size-small);

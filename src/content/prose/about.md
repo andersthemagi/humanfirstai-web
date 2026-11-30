@@ -1,6 +1,6 @@
 ---
 title: Our mission
-intro: We want everyone to benefit from AI, especially people who are usually left out.
+intro: As AI changes the world, we're holding the door open, for everyone, and especially for those who've always been left outside.
 ---
 
 ## Where we are now

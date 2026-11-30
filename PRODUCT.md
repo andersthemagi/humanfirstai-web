@@ -81,7 +81,7 @@ Binding, from the brand repository (hkcarre/humanfirstai, `docs/`):
 - Voice: the neighbourhood teacher. Plain words, reading age twelve, no exclamation marks, no
   "unlock/revolutionise/seamless/AI-powered". Say what a tool cannot do in the same breath.
   On this site the copy is also plain and literal: labels name what they lead to, and the
-  tagline is the only metaphor. Rules, reasons and canonical labels are in `VOICE.md`.
+  tagline is the only metaphor, apart from the mission statement on About. Rules, reasons and canonical labels are in `VOICE.md`.
 
 ## Evidence on Hand
 

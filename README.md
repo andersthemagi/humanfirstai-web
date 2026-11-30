@@ -26,12 +26,12 @@ Netlify rebuilds the site in about a minute.
 | **Blog** | The Blog page. Paste a link in "Published elsewhere?" to point at a piece on another site, or write the text here. |
 | **Team** | "Our team" on the About page. Everyone gets the same card: a photo (or their initial until there is one), their name and a link. No titles. Only upload a photo the person has agreed to. |
 | **Pages** | Home page wording (headline, the three "Get involved" cards, the four "How we work" statements, the closing line), the About page and the Privacy page. Each has an English and a Spanish entry. |
-| **Settings** | The Substack address the newsletter forms use. |
+| **Settings** | The Substack address the newsletter forms use, and the LinkedIn page linked from Contact. |
 
 **The sign-up.** Every "Sign up" form promises one thing: an email when something has a
 date and a place. If it becomes a regular newsletter, change the note in
 `src/components/NewsletterForm.astro` so it says so. The forms subscribe people to Substack once the
-address is set in the editor under **Settings → Newsletter**. They post straight to Substack's
+address is set in the editor under **Settings → Newsletter and links**. They post straight to Substack's
 sign-up endpoint, styled as our own form, with no embed. Until that address is set, sign-ups are
 kept in Netlify under **Forms → newsletter**. Export them as CSV and import them into Substack
 (Subscribers → Import) when it exists.

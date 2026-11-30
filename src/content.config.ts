@@ -95,6 +95,8 @@ const settings = defineCollection({
   schema: z.object({
     newsletterUrl: z.union([z.string().url(), z.literal('')]).default(''),
     newsletterName: z.string().default('Human First AI'),
+    // Our LinkedIn page, linked from Contact. Left empty, the line is not shown.
+    linkedinUrl: z.union([z.string().url(), z.literal('')]).default(''),
   }),
 });
 

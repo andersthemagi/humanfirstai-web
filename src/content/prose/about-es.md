@@ -1,6 +1,6 @@
 ---
 title: Nuestra misión
-intro: Queremos que todo el mundo se beneficie de la IA, sobre todo quienes suelen quedarse fuera.
+intro: Mientras la IA cambia el mundo, mantenemos la puerta abierta a todas las personas, y sobre todo a quienes siempre se han quedado fuera.
 ---
 
 ## Dónde estamos
