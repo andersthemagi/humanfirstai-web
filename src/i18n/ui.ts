@@ -140,6 +140,7 @@ const en = {
     hint: 'Tell us where you are and what you have in mind.',
     send: 'Send message',
     use: 'We use your name and email only to reply to you. <a href="{privacy}">Privacy</a>',
+    linkedin: 'You can also find us on <a href="{linkedin}">LinkedIn</a>.',
   },
 
   thanks: {
@@ -267,6 +268,7 @@ const es: Words = {
     hint: 'Cuéntanos dónde estás y qué tienes en mente.',
     send: 'Enviar mensaje',
     use: 'Usamos tu nombre y tu correo solo para contestarte. <a href="{privacy}">Privacidad</a>',
+    linkedin: 'También estamos en <a href="{linkedin}">LinkedIn</a>.',
   },
 
   thanks: {

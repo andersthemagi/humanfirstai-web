@@ -122,6 +122,10 @@ the site.
   door does not go anywhere", "we open doors". The share image `public/og.png` repeats the
   home headline. If the headline changes, redraw the image and change its description
   (`shareAlt` in `ui.ts`) at the same time.
+- One exception, decided by Andrés on 30 Nov 2026: the mission statement at the top of the About
+  page (the `intro` in `about.md` and `about-es.md`) uses the team's own wording, with the door
+  and with contractions. Do not rewrite it to fit the rules here. The voice is still being
+  defined.
 
 ### Sentences
 

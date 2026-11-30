@@ -1,7 +1,7 @@
 ---
 title: Privacy
 intro: What this site collects about you, what we do with it and how to have it deleted.
-updated: 2026-11-13
+updated: 2026-11-30
 unreviewed: true
 ---
 
@@ -52,7 +52,7 @@ If you think we have handled your details badly, you can complain to the Spanish
 
 ## Links to other sites
 
-Some of our articles are published on GitHub Pages, and our team's profiles are on LinkedIn. Those sites have their own privacy policies, and what they collect is up to them.
+Some of our articles are published on GitHub Pages, and our page and our team's profiles are on LinkedIn. Those sites have their own privacy policies, and what they collect is up to them.
 
 ## Who is responsible
 
